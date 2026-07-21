@@ -1,0 +1,15 @@
+{
+  "packages": [
+    { "name": "nodejs" },
+    { "name": "git" },
+    { "name": "awscli" },
+    { "name": "python" },
+    { "name": "jq" },
+    { "name": "gradle" },
+    { "name": "ruby" },
+    { "name": "kona" },
+    { "name": "openvpn" },
+    { "name": "root-repo" },
+    { "name": "aichat" }
+  ]
+}
